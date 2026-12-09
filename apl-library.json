@@ -1,20 +1,20 @@
 {
-  "name": "pynmea2",
-  "package": "pynmea2",
-  "version": "1.0.0",
-  "title": "مكتبة pynmea2 — مكتبة pynmea2 للغة APL للغة APL",
-  "description": "مكتبة pynmea2 للغة APL. كلمات عربية للغة APL تلف حزمة pynmea2.",
-  "entry": "pynmea2_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pynmea2"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pynmea2"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pynmea2"
+ "name": "pynmea2",
+ "package": "pynmea2",
+ "version": "1.0.0",
+ "title": "مكتبة pynmea2 للغة APL",
+ "description": "مكتبة pynmea2 للغة APL. كلمات عربية للغة APL تلف حزمة pynmea2.",
+ "entry": "pynmea2_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pynmea2"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pynmea2"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pynmea2"
 }
