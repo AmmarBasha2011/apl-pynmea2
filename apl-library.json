@@ -3,7 +3,7 @@
  "package": "pynmea2",
  "version": "1.0.0",
  "title": "مكتبة pynmea2 للغة APL",
- "description": "مكتبة pynmea2 للغة APL. كلمات عربية للغة APL تلف حزمة pynmea2.",
+ "description": "قراءة رسائل تحديد المواقع NMEA بأسماء عربية: الأنواع والتدفّق.",
  "entry": "pynmea2_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
